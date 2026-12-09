@@ -1,0 +1,16 @@
+sample_0000_Ng2_phase1_gnn.npz
+sample_0015_Ng2_phase1_gnn.npz
+sample_0016_Ng2_phase1_gnn.npz
+sample_0024_Ng2_phase1_gnn.npz
+sample_1375_Ng3_phase1_gnn.npz
+sample_1387_Ng3_phase1_gnn.npz
+sample_1388_Ng3_phase1_gnn.npz
+sample_1391_Ng3_phase1_gnn.npz
+sample_2753_Ng4_phase1_gnn.npz
+sample_2760_Ng4_phase1_gnn.npz
+sample_2768_Ng4_phase1_gnn.npz
+sample_2774_Ng4_phase1_gnn.npz
+sample_4130_Ng5_phase1_gnn.npz
+sample_4136_Ng5_phase1_gnn.npz
+sample_4137_Ng5_phase1_gnn.npz
+sample_4142_Ng5_phase1_gnn.npz

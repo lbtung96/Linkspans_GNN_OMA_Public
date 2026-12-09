@@ -1,0 +1,22 @@
+/data/*
+!/data/splits/
+/data/splits/*
+!/data/splits/*.txt
+!/data/inputs/
+/data/inputs/*
+!/data/inputs/s1_rejections.csv
+!/data/inputs/noise_fit.json
+
+/runs/
+/logs/
+/results/
+/outputs/
+__pycache__/
+*.pyc
+**/_mock/
+*.tmp
+
+# real-bridge data (not public; available on request)
+/field_measurements_raw/
+/SSI_modal_infor/
+/phase3_real_graphs/

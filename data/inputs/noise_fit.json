@@ -1,0 +1,6 @@
+{
+  "alpha_s": 0.2,
+  "alpha_source": "manual",
+  "rule": "Measurement-noise level of the noisy training records. Peak-to-background cannot be matched for support excitation; 0.2 matches the field records' background coherency (0.477) and is within 0.02 of their coherency at the modes (0.941).",
+  "pass": true
+}
